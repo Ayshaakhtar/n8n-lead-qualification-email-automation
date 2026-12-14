@@ -108,6 +108,15 @@ Successfully tested:
 - `docs/` - Project documentation
 - `screenshots/` - Workflow and execution screenshots
 
+## Security & Privacy
+
+- API credentials and authentication tokens are not included in the workflow export.
+- Configure your own credentials when importing the workflow.
+- Never upload API keys, passwords, OAuth tokens, or private account information to GitHub.
+- Avoid using real customer information in public demonstrations or screenshots.
+- Use test data when sharing workflow executions publicly.
+- Restrict access to production webhook endpoints and protect customer data stored in Google Sheets.
+
 ## Author
 
 **Aysha Akter Mahin**
