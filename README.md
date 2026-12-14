@@ -136,7 +136,7 @@ Successfully tested:
 ![Sales Notification](screenshots/03-sales-notification.png)
 
 ### 04-invalid-test.png
-![Invalid Lead Test](screenshots/04-invalid-test.png)
+![Invalid Lead Test](screenshots/04-Invalid%20Lead%20Test.png)
 
 ## Project Structure
 
