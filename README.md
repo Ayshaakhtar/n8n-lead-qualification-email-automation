@@ -41,6 +41,20 @@ It reduces manual work and ensures qualified leads are communicated to the sales
 7. Notify the internal sales team.
 8. Return a response to the webhook.
 
+## Installation & Setup
+
+1. Download the workflow JSON file from the `workflow` folder.
+2. Open your n8n instance.
+3. Import the downloaded JSON workflow.
+4. Configure your own credentials for:
+   - Google Sheets
+   - Gmail
+5. Select your Google Sheets document and configure the required worksheet.
+6. Review the webhook settings and update any environment-specific configuration.
+7. Test the workflow using the sample scenarios before activating it.
+
+**Note:** Credentials are not included in the exported workflow. You must connect your own accounts and configure the required settings before running it.
+
 ## Email Automation
 
 **Qualified leads:**
