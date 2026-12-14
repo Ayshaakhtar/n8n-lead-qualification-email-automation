@@ -55,6 +55,42 @@ It reduces manual work and ensures qualified leads are communicated to the sales
 
 **Note:** Credentials are not included in the exported workflow. You must connect your own accounts and configure the required settings before running it.
 
+## Sample Webhook Request
+
+Send a POST request to your n8n production or test webhook URL.
+
+**Example JSON payload:**
+
+```json
+{
+  "name": "Rahim Ahmed",
+  "email": "rahim@example.com",
+  "company": "TechCorp",
+  "budget": 75000,
+  "product": "Laptop"
+}
+```
+
+**Testing with PowerShell:**
+
+```powershell
+$body = @{
+    name = "Rahim Ahmed"
+    email = "rahim@example.com"
+    company = "TechCorp"
+    budget = 75000
+    product = "Laptop"
+} | ConvertTo-Json
+
+Invoke-RestMethod `
+    -Uri "YOUR_N8N_WEBHOOK_URL" `
+    -Method Post `
+    -ContentType "application/json" `
+    -Body $body
+```
+
+Replace `YOUR_N8N_WEBHOOK_URL` with your actual n8n webhook URL. Use the test URL while testing and the production URL when the workflow is active.
+
 ## Email Automation
 
 **Qualified leads:**
@@ -100,7 +136,7 @@ Successfully tested:
 ![Sales Notification](screenshots/03-sales-notification.png)
 
 ### 04-invalid-test.png
-![Qualified Lead](screenshots/04-invalid-test.png)
+![Invalid Lead Test](screenshots/04-invalid-test.png)
 
 ## Project Structure
 
@@ -116,6 +152,14 @@ Successfully tested:
 - Avoid using real customer information in public demonstrations or screenshots.
 - Use test data when sharing workflow executions publicly.
 - Restrict access to production webhook endpoints and protect customer data stored in Google Sheets.
+
+## Project Limitations
+
+- Lead qualification depends on predefined budget and product criteria configured in the workflow.
+- Qualification rules must be manually updated when business requirements change.
+- Duplicate detection depends on the email address and the data available in Google Sheets.
+- Email notifications require valid Gmail credentials and proper account configuration.
+- The workflow is designed as a demonstration project and may require additional error handling, security controls, and scalability improvements before production deployment.
 
 ## Author
 
