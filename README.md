@@ -49,9 +49,15 @@ It reduces manual work and ensures qualified leads are communicated to the sales
 4. Configure your own credentials for:
    - Google Sheets
    - Gmail
-5. Select your Google Sheets document and configure the required worksheet.
-6. Review the webhook settings and update any environment-specific configuration.
-7. Test the workflow using the sample scenarios before activating it.
+5. Configure webhook authentication:
+   - Open the **Lead Qualification Webhook** node.
+   - Create a new **Header Auth** credential.
+   - Enter the same header name and secret value configured for your webhook.
+   - Save the credential and assign it to the webhook node.
+   - Include the authentication header in every webhook request.
+6. Select your Google Sheets document and configure the required worksheet.
+7. Review the webhook settings and update any environment-specific configuration.
+8. Test the workflow using the sample scenarios before activating it.
 
 **Note:** Credentials are not included in the exported workflow. You must connect your own accounts and configure the required settings before running it.
 
