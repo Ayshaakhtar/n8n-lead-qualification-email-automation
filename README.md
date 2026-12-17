@@ -28,7 +28,6 @@ It reduces manual work and ensures qualified leads are communicated to the sales
 - OAuth2
 - Webhooks
 - JSON
-- HTTP requests
 
 ## Workflow
 
