@@ -135,6 +135,8 @@ Successfully tested:
 ### Internal Sales Notification
 ![Sales Notification](screenshots/03-sales-notification.png)
 
+### Invalid Request Test
+![Invalid Request Test](screenshots/04-invalid-test.png)
 
 ## Project Structure
 
