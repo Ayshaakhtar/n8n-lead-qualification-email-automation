@@ -16,7 +16,6 @@
       ],
       "id": "89b3a722-59f4-4a7a-898e-faa191ee6bb3",
       "name": "Lead Qualification Webhook",
-      "webhookId": "YOUR_WEBHOOK_ID_HERE"
     },
     {
       "parameters": {
@@ -639,7 +638,6 @@
       ],
       "id": "a37bd53d-c207-48ce-b735-b1cae112bf1d",
       "name": "Send a message",
-      "webhookId": "YOUR_GMAIL_WEBHOOK_ID",
       "onError": "continueRegularOutput"
     },
     {
@@ -658,7 +656,6 @@
       ],
       "id": "14f35d69-338a-4cd3-b0bb-196b2de5f613",
       "name": "Notify Sales Team",
-      "webhookId": "YOUR_GMAIL_WEBHOOK_ID",
       "onError": "continueRegularOutput"
     },
     {
@@ -911,11 +908,6 @@
   "settings": {
     "executionOrder": "v1",
     "binaryMode": "separate"
-  },
-  "versionId": "541b5349-53a9-47d7-a965-41cd3a7d15d8",
-  "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "INSTANCE_ID_PLACEHOLDER"
   },
   "nodeGroups": [],
   "id": "hZeN6MYd4C98VqLx",
