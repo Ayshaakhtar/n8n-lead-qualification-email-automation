@@ -76,10 +76,7 @@ Send a POST request to your n8n production or test webhook URL.
   "product": "Laptop"
 }
 ```
-
-**Testing with PowerShell:**
-
-```powershell
+powershell
 $body = @{
     name = "Rahim Ahmed"
     email = "rahim@example.com"
@@ -88,9 +85,14 @@ $body = @{
     product = "Laptop"
 } | ConvertTo-Json
 
+$headers = @{
+    "YOUR_HEADER_NAME" = "YOUR_SECRET_VALUE"
+}
+
 Invoke-RestMethod `
     -Uri "YOUR_N8N_WEBHOOK_URL" `
     -Method Post `
+    -Headers $headers `
     -ContentType "application/json" `
     -Body $body
 ```
