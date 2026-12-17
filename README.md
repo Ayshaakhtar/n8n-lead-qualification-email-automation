@@ -140,7 +140,7 @@ Successfully tested:
 
 ## Project Structure
 
-- `workflow/` - Sanitized n8n workflow JSON
+- `Workflow/` - Sanitized n8n workflow JSON
 - `docs/` - Project documentation
 - `screenshots/` - Workflow and execution screenshots
 
