@@ -253,10 +253,6 @@
         384,
         0
       ],
-      "id": "3b847884-78a4-4e11-9535-006874dba48b",
-      "name": "Send Qualified Lead to External API",
-      "onError": "continueErrorOutput"
-    },
     {
       "parameters": {
         "conditions": {
@@ -776,7 +772,6 @@
             "index": 0
           },
           {
-            "node": "Send Qualified Lead to External API",
             "type": "main",
             "index": 0
           }
