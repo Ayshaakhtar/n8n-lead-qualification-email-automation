@@ -210,51 +210,6 @@
     },
     {
       "parameters": {
-        "method": "POST",
-        "url": "YOUR_API_ENDPOINT",
-        "sendBody": true,
-        "bodyParameters": {
-          "parameters": [
-            {
-              "name": "Name",
-              "value": "={{ $json.lead_name }}"
-            },
-            {
-              "name": "Email",
-              "value": "={{ $json.email }}"
-            },
-            {
-              "name": "Company",
-              "value": "={{ $json.company }}"
-            },
-            {
-              "name": "Budget",
-              "value": "={{ $json.budget }}"
-            },
-            {
-              "name": "Product",
-              "value": "={{ $json.product }}"
-            },
-            {
-              "name": "Status",
-              "value": "={{ $json.lead_status }}"
-            },
-            {
-              "name": "Lead_message",
-              "value": "={{ $json.lead_message }}"
-            }
-          ]
-        },
-        "options": {}
-      },
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.5,
-      "position": [
-        384,
-        0
-      ],
-    {
-      "parameters": {
         "conditions": {
           "options": {
             "caseSensitive": true,
