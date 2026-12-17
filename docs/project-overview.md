@@ -14,7 +14,6 @@ This workflow automates the lead management process from submission to notificat
 - Webhooks
 - Google Sheets
 - Gmail
-- HTTP Request
 - JavaScript expressions
 - JSON
 
