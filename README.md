@@ -43,7 +43,7 @@ It reduces manual work and ensures qualified leads are communicated to the sales
 
 ## Installation & Setup
 
-1. Download the workflow JSON file from the `workflow` folder.
+1. Download the workflow JSON file from the `Workflow` folder.
 2. Open your n8n instance.
 3. Import the downloaded JSON workflow.
 4. Configure your own credentials for:
