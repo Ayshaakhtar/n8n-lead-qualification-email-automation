@@ -718,20 +718,16 @@
         ]
       ]
     },
-    "Preserve Qualified Lead Data": {
-      "main": [
-        [
-          {
-            "node": "Merge",
-            "type": "main",
-            "index": 0
-          },
-          {
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
+  "Preserve Qualified Lead Data": {
+  "main": [
+    [
+      {
+        "node": "Merge",
+        "type": "main",
+        "index": 0
+      }
+    ]
+  ]
     },
     "If": {
       "main": [
