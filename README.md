@@ -67,16 +67,9 @@ Send a POST request to your n8n production or test webhook URL.
 
 **Example JSON payload:**
 
-```json
-{
-  "name": "Rahim Ahmed",
-  "email": "rahim@example.com",
-  "company": "TechCorp",
-  "budget": 75000,
-  "product": "Laptop"
-}
-```
-powershell
+**Testing with PowerShell:**
+
+```powershell
 $body = @{
     name = "Rahim Ahmed"
     email = "rahim@example.com"
